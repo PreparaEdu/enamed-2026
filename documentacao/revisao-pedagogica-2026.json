@@ -1,0 +1,5333 @@
+{
+  "year": 2026,
+  "reviewDate": "2026-12-18",
+  "method": "Leitura dos 100 enunciados e alternativas, conferência das 100 respostas no gabarito definitivo e das imagens de 7 itens. Competência principal definida pela operação explicitamente exigida no comando; secundária registrada apenas quando sustenta uma demanda adicional relevante. Áreas, subáreas e temas são decisões analíticas, não metadados oficiais por item. Alterações incluem correções e aperfeiçoamentos de precisão, não 81 erros independentes confirmados.",
+  "sourceWorkbook": "analise_comparativa_enamed_2025_2026 (1).xlsx",
+  "sheet": "Prova 2026",
+  "exam": "fontes/2026/2026_caderno_1.pdf",
+  "examSha256": "194e5ba39f98a0cf191011ab0f92f8d59bcecb64b01dc1deb85d77fa4b271666",
+  "answerKey": "fontes/2026/2026_gabarito_caderno_1.pdf",
+  "matrix": {
+    "source": "Portaria Inep nº 478, de 18 de julho de 2025, artigo 6º",
+    "url": "https://www.in.gov.br/en/web/dou/-/portaria-n-478-de-18-de-julho-de-2025-643085112",
+    "consultedCopy": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2025/07/PORTARIA-No-478-DE-18-DE-JULHO-DE-2025-PORTARIA-No-478-DE-18-DE-JULHO-DE-2025-DOU-Imprensa-Nacional.pdf",
+    "codeConvention": "C01 a C15 são identificadores analíticos locais para os incisos I a XV do artigo 6º; não são códigos de classificação oficial por item publicados pelo Inep.",
+    "competencies": {
+      "C01": {
+        "clause": "I",
+        "label": "Singularidade, diversidade, equidade e direitos humanos"
+      },
+      "C02": {
+        "clause": "II",
+        "label": "Hipóteses diagnósticas e plano propedêutico a partir dos dados clínicos"
+      },
+      "C03": {
+        "clause": "III",
+        "label": "Solicitação e interpretação de exames complementares"
+      },
+      "C04": {
+        "clause": "IV",
+        "label": "Elaboração, pactuação e acompanhamento do plano terapêutico"
+      },
+      "C05": {
+        "clause": "V",
+        "label": "Reconhecimento, diagnóstico e tratamento de urgências e emergências"
+      },
+      "C06": {
+        "clause": "VI",
+        "label": "Indicação e realização segura de procedimentos clínicos ou cirúrgicos"
+      },
+      "C07": {
+        "clause": "VII",
+        "label": "Necessidades coletivas e proposição de intervenções com participação comunitária"
+      },
+      "C08": {
+        "clause": "VIII",
+        "label": "Intervenções coletivas, educação, promoção, prevenção e vigilância em saúde"
+      },
+      "C09": {
+        "clause": "IX",
+        "label": "Políticas e redes do SUS, referência e contrarreferência"
+      },
+      "C10": {
+        "clause": "X",
+        "label": "Comunicação clara, acessível, empática e segura"
+      },
+      "C11": {
+        "clause": "XI",
+        "label": "Trabalho em equipe com ética e respeito interprofissional"
+      },
+      "C12": {
+        "clause": "XII",
+        "label": "Prontuário, documentos médicos, declaração de óbito e notificações"
+      },
+      "C13": {
+        "clause": "XIII",
+        "label": "Ética profissional, sigilo, autonomia e direitos do paciente"
+      },
+      "C14": {
+        "clause": "XIV",
+        "label": "Educação permanente, análise crítica da literatura e prática baseada em evidências"
+      },
+      "C15": {
+        "clause": "XV",
+        "label": "Uso crítico e responsável das tecnologias da informação e comunicação"
+      }
+    }
+  },
+  "summary": {
+    "reviewed": 100,
+    "adjusted": 81,
+    "unchanged": 19,
+    "fields": {
+      "subarea": 28,
+      "content": 59,
+      "theme": 35,
+      "task": 32,
+      "primaryCompetency": 32,
+      "secondaryCompetency": 52,
+      "area": 7
+    }
+  },
+  "revisions": [
+    {
+      "question": 1,
+      "pagePdf": 3,
+      "book2Question": 30,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Pneumologia e infectologia respiratória",
+        "content": "Delirium associado a provável pneumonia e decisão de encaminhamento urgente",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 7
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Geriatria e urgências clínicas",
+        "content": "Síndrome confusional aguda em idoso com sinais respiratórios: encaminhamento à urgência",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 7
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "O comando exige a conduta inicial e o gabarito indica encaminhamento à UPA. Delirium é manifestação de possível doença clínica aguda; não justifica tratar o tema principal como saúde mental. C05 e C09 são compatíveis com reconhecimento da urgência e referência na rede.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "pagePdf": 3,
+      "book2Question": 31,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Obstrução aguda de via aérea superior com estridor e sialorreia",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 8
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Epiglotite aguda na criança: reconhecimento diagnóstico de obstrução de via aérea superior",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C05",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 8
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando solicita a principal hipótese diagnóstica, não o tratamento. O gabarito C identifica epiglotite; a gravidade respiratória sustenta C05 como secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "pagePdf": 3,
+      "book2Question": 32,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Gestante politraumatizada: prioridades de estabilização materna",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 9
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Trauma na gestante: deslocamento uterino manual para reduzir compressão aortocava",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 9
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O item pergunta uma manobra de suporte no trauma; C05 principal e C06 secundária permanecem adequadas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "pagePdf": 3,
+      "book2Question": 33,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Endometriose profunda e exame de imagem inicial",
+        "theme": "Obstetrícia e pré-natal",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 10
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Endometriose profunda e exame de imagem inicial",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 10
+      },
+      "changedFields": [
+        "subarea",
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "Dor cíclica, hematoquezia menstrual e nódulos no fórnice orientam investigação de endometriose, não obstetrícia ou pré-natal. A tarefa e C03/C02 estão adequadas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 5,
+      "pagePdf": 3,
+      "book2Question": 34,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Infectologia",
+        "content": "Dengue com sinais de alarme e confirmação conforme fase da doença",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 11
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Infectologia",
+        "content": "Dengue no sétimo dia de doença: escolha do teste de confirmação diagnóstica",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 11
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando cobra o exame confirmatório segundo a fase da doença; C03 é central. Vigilância coletiva (C08) não é a decisão solicitada; hipótese diagnóstica (C02) é pertinente.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 6,
+      "pagePdf": 4,
+      "book2Question": 35,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Aumento de agravos no território e resposta da equipe da atenção primária",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 12
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Onda de calor: prevenção de agravos e monitoramento de pessoas vulneráveis no território",
+        "theme": "Saúde ambiental e prevenção de agravos",
+        "task": "Educação em saúde",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 12
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "task",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O plano correto combina orientações preventivas e monitoramento territorial. C08 principal e C07 secundária representam intervenção coletiva; o comando não cobra fluxo de referência (C09).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C07",
+          "article": 6,
+          "clause": "VII"
+        }
+      ]
+    },
+    {
+      "question": 7,
+      "pagePdf": 4,
+      "book2Question": 36,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Risco de suicídio em adolescente e manejo inicial seguro",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 13
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Sofrimento psíquico em adolescente sem risco suicida iminente: cuidado familiar e multiprofissional na APS",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C11",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 13
+      },
+      "changedFields": [
+        "content",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "Há negação de intenção e planejamento suicida e funcionalidade preservada. O gabarito propõe cuidado compartilhado na UBS, não manejo de emergência; C04/C11 representam plano terapêutico e equipe.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C11",
+          "article": 6,
+          "clause": "XI"
+        }
+      ]
+    },
+    {
+      "question": 8,
+      "pagePdf": 4,
+      "book2Question": 23,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Síndrome coronariana aguda sem supradesnivelamento e estratégia diagnóstica",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C05",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 14
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Síndrome coronariana aguda sem supradesnivelamento e estratégia diagnóstica",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C05",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 14
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "A próxima conduta é repetir a troponina na avaliação de possível síndrome coronariana aguda. Investigação, C03 principal e C05 secundária são compatíveis com o comando.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 9,
+      "pagePdf": 4,
+      "book2Question": 24,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Exacerbação aguda de asma em criança",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 15
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Exacerbação aguda de asma em criança",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 15
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "A seleção de medicação após resposta insuficiente na crise asmática é manejo de urgência pediátrica: C05 principal e C04 secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 10,
+      "pagePdf": 4,
+      "book2Question": 25,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Dor no pós-operatório de hernioplastia e distinção de complicação infecciosa",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 16
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Infecção superficial de ferida após hernioplastia: indicação de exploração local",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Procedimento",
+        "complexity": "N2",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 16
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O gabarito determina exploração local de ferida com sinais inflamatórios; o foco não é apenas dor nem emergência sistêmica. A indicação de procedimento corresponde a C06.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 11,
+      "pagePdf": 5,
+      "book2Question": 26,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Descolamento prematuro de placenta com sofrimento fetal",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 17
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Descolamento prematuro de placenta com sofrimento fetal",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 17
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "Sangramento, hipertonia e alteração persistente da frequência fetal exigem interrupção rápida: conduta em emergência obstétrica, C05. Não é necessário forçar competência secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 12,
+      "pagePdf": 5,
+      "book2Question": 27,
+      "key": "A",
+      "officialStatus": "Desconsiderada pela TRI",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Suspeita de tuberculose em pessoa em situação de rua e articulação do cuidado",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 18
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Tuberculose com tratamento interrompido em pessoa em situação de rua: acesso e continuidade do cuidado na UBS",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Organização do cuidado",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C01",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 18
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O diagnóstico já foi feito; pergunta-se onde reiniciar o tratamento. A escolha é de acesso e coordenação na rede, com equidade e superação de barreiras. Item desconsiderado pela TRI permanece com esse status.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C01",
+          "article": 6,
+          "clause": "I"
+        }
+      ]
+    },
+    {
+      "question": 13,
+      "pagePdf": 5,
+      "book2Question": 28,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Aumento de crises hipertensivas e organização do cuidado longitudinal",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 19
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Aumento de crises hipertensivas e organização do cuidado longitudinal",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 19
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede reconhecer falhas no cuidado e no fluxo de informação da equipe, não tratar hipertensão individual. A organização longitudinal da APS é principal; C09/C07 são mais pertinentes que comunicação interpessoal (C10).",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C07",
+          "article": 6,
+          "clause": "VII"
+        }
+      ]
+    },
+    {
+      "question": 14,
+      "pagePdf": 5,
+      "book2Question": 29,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Transtorno alimentar restritivo com medo intenso de engordar",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C10",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 20
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Bulimia nervosa: compulsão alimentar com comportamentos compensatórios sem baixo peso",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 20
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O gabarito é bulimia; não se trata de anorexia restritiva. A tarefa exige hipótese diagnóstica (C02), sem decisão específica de comunicação que sustente C10.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 15,
+      "pagePdf": 5,
+      "book2Question": 16,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Cardiomiopatia chagásica crônica e confirmação sorológica",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 21
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Cardiomiopatia chagásica crônica e confirmação sorológica",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 21
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando pede exame confirmatório para doença de Chagas crônica com cardiomiopatia: investigação laboratorial, C03 principal e C02 secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 16,
+      "pagePdf": 6,
+      "book2Question": 17,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Exantema febril agudo na primeira infância",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 22
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Exantema súbito: identificação do herpes-vírus humano 6",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 22
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A sequência febre-exantema cobra identificação etiológica clínica; não há solicitação ou interpretação de exame complementar para C03.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 17,
+      "pagePdf": 6,
+      "book2Question": 18,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Endocrinologia e metabolismo",
+        "content": "Dor em hipocôndrio direito com febre: investigação de doença biliar aguda",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 23
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Colecistite aguda calculosa: indicação de colecistectomia de urgência",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C05",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 23
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede conduta e o gabarito indica cirurgia urgente. O assunto não é endocrinologia, saúde da criança ou investigação adicional; C06 indica procedimento e C05 a urgência.",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        },
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 18,
+      "pagePdf": 6,
+      "book2Question": 19,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Gestação inicial com dor pélvica e sangramento: localização da gestação",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C05",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 24
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Gestação ectópica tubária estável com queda do beta-HCG: manejo expectante e monitoramento",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Acompanhamento",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 24
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O diagnóstico e a tendência do beta-HCG já são fornecidos; cobra-se estratégia de manejo conservador com seguimento laboratorial, sem emergência hemodinâmica.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 19,
+      "pagePdf": 6,
+      "book2Question": 20,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Planejamento territorial para obesidade e hipertensão",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C07",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 25
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Planejamento territorial para obesidade e hipertensão",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Educação em saúde",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 25
+      },
+      "changedFields": [
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando solicita estratégia educativa alimentar para a população, e não uma etapa de gestão. C08 trata de educação e promoção em saúde; C07 fundamenta o planejamento territorial.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C07",
+          "article": 6,
+          "clause": "VII"
+        }
+      ]
+    },
+    {
+      "question": 20,
+      "pagePdf": 6,
+      "book2Question": 21,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Comunicação clínica e coordenação do cuidado em dor abdominal recorrente",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Comunicação",
+        "complexity": "N3",
+        "primaryCompetency": "C10",
+        "secondaryCompetency": "",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 26
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde do trabalhador e vigilância",
+        "content": "Intoxicação ocupacional por chumbo: notificação no Sinan e comunicação à Vigilância em Saúde do Trabalhador",
+        "theme": "Saúde do trabalhador",
+        "task": "Notificação e vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C12",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 26
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando é explícito sobre vigilância de intoxicação ocupacional e registro no Sinan; não cobra comunicação clínica de dor abdominal. C12 inclui notificação e C08 vigilância.",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C12",
+          "article": 6,
+          "clause": "XII"
+        },
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        }
+      ]
+    },
+    {
+      "question": 21,
+      "pagePdf": 7,
+      "book2Question": 22,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Episódio maníaco em usuária de CAPS",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 27
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Semiologia do estado maniforme: identificação de humor hipertímico, taquipsiquismo e taquilalia",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 27
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O item pede nomear alterações psicopatológicas observadas, não estabelecer sozinho um episódio sindrômico completo. C02 permanece adequada.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 22,
+      "pagePdf": 7,
+      "book2Question": 44,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Endocrinologia e metabolismo",
+        "content": "Descompensação aguda do diabetes com suspeita de cetoacidose",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 28
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Endocrinologia e metabolismo",
+        "content": "Hiperglicemia sem cetoacidose ou estado hiperosmolar: diagnóstico diferencial laboratorial",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 28
+      },
+      "changedFields": [
+        "content",
+        "primaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "Cetonas ausentes, pH e osmolaridade sem critérios de crise excluem cetoacidose. O gabarito é hiperglicemia não crítica; C02/C03 cobrem diagnóstico e interpretação dos dados.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 23,
+      "pagePdf": 7,
+      "book2Question": 45,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Anemia ferropriva na criança e reposição terapêutica",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 29
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Anemia ferropriva na criança e reposição terapêutica",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 29
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "A interpretação do hemograma sustenta reposição terapêutica e orientação alimentar; C04 principal e C03 secundária são pertinentes.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 24,
+      "pagePdf": 7,
+      "book2Question": 46,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Íleo ou complicação pós-operatória após hemicolectomia",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 30
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Íleo paralítico fisiológico no pós-operatório: conduta conservadora e deambulação precoce",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 30
+      },
+      "changedFields": [
+        "content",
+        "primaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O quadro estável no segundo dia de pós-operatório, sem peritonite, leva a cuidado conservador; não configura emergência que justifique C05 principal. A imagem participa da distinção diagnóstica (C03 secundária).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 25,
+      "pagePdf": 8,
+      "book2Question": 47,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Corrimento vaginal com dor pélvica: manejo sindrômico inicial",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C02",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 31
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Doença inflamatória pélvica: escolha do esquema antimicrobiano",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C02",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 31
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "Dor à mobilização do colo e anexial bilateral direcionam doença inflamatória pélvica; a tarefa é terapêutica (C04) apoiada no diagnóstico (C02).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 26,
+      "pagePdf": 8,
+      "book2Question": null,
+      "key": "6",
+      "officialStatus": "Anulada",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Prevenção combinada de IST/HIV para profissional do sexo",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Prevenção",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 32
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Prevenção combinada de IST/HIV para profissional do sexo",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Prevenção",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 32
+      },
+      "changedFields": [
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O item versa sobre esquema de PrEP e acompanhamento individual: prevenção (C08) com prescrição terapêutica (C04), não organização da rede. Por ser anulado, não se valida uma alternativa como correta nem se altera o status.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 27,
+      "pagePdf": 8,
+      "book2Question": 49,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Desempenho de teste de triagem para diabetes na atenção primária",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Análise de evidências",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C14",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 33
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Desempenho de teste de triagem para diabetes na atenção primária",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Análise de evidências",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C14",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 33
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "Cálculo e interpretação da razão de verossimilhança de teste diagnóstico correspondem a C03, com leitura crítica de evidências (C14).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C14",
+          "article": 6,
+          "clause": "XIV"
+        }
+      ]
+    },
+    {
+      "question": 28,
+      "pagePdf": 9,
+      "book2Question": 50,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Transtorno de personalidade borderline",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C10",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 34
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Transtorno de personalidade borderline",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 34
+      },
+      "changedFields": [
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando exige diagnóstico de transtorno de personalidade borderline (C02), sem relação com tema infeccioso nem tarefa comunicacional específica (C10).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 29,
+      "pagePdf": 9,
+      "book2Question": 37,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Flutter atrial de duração superior a 48 horas: anticoagulação antes de cardioversão",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 35
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Arritmia atrial de duração superior a 48 horas: anticoagulação em paciente estável",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 35
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "A conduta solicitada é anticoagulação em arritmia atrial com mais de 48 horas; C04 principal e C03 secundária são pertinentes. A imagem do ECG foi conferida; o conteúdo foi descrito sem impor um subtipo de ritmo além do necessário à tarefa.",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 30,
+      "pagePdf": 10,
+      "book2Question": 38,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Sopro cardíaco identificado em avaliação de saúde do adolescente",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 36
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Sopro cardíaco inocente na adolescência: reconhecimento pelos achados do exame físico",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 36
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A pergunta exige reconhecer características auscultatórias; não há exame complementar que sustente C03. A hipótese clínica corresponde a C02.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 31,
+      "pagePdf": 10,
+      "book2Question": 39,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Profilaxia do tétano após ferimento contaminado",
+        "theme": "Trauma e urgência cirúrgica",
+        "task": "Prevenção",
+        "complexity": "N2",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C05",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 37
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Anestesiologia e segurança perioperatória",
+        "content": "Toxicidade sistêmica por anestésico local durante desbridamento: reconhecimento diagnóstico",
+        "theme": "Segurança do paciente e complicações de procedimentos",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C06",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 37
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pergunta a causa de parestesias periorais, gosto metálico, zumbido e convulsão após lidocaína. Tétano aparece como distrator, não como prevenção solicitada. C02/C06 representam diagnóstico e segurança do procedimento.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        }
+      ]
+    },
+    {
+      "question": 32,
+      "pagePdf": 10,
+      "book2Question": 40,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Curva glicêmica e diagnóstico de diabetes mellitus gestacional",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Interpretação de exames",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 38
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Diabetes gestacional: monitoramento glicêmico após orientação alimentar e atividade física",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Acompanhamento",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 38
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A curva já é fornecida e o comando pede o seguimento imediato do tratamento, com glicemia capilar. C04 é principal, com C03 secundária para monitorização.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 33,
+      "pagePdf": 10,
+      "book2Question": 41,
+      "key": "B",
+      "officialStatus": "Desconsiderada pela TRI",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Rastreamento lipídico infantil com histórico familiar de hipercolesterolemia",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 39
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Rastreamento lipídico infantil com histórico familiar de hipercolesterolemia",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 39
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "Solicitar perfil lipídico em criança com risco familiar é investigação preventiva; C03/C08 são adequadas. O status de desconsiderada pela TRI é preservado.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        }
+      ]
+    },
+    {
+      "question": 34,
+      "pagePdf": 11,
+      "book2Question": 42,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Indicadores epidemiológicos de HIV e resposta de vigilância",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 40
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Indicadores de HIV: relação entre prevalência, incidência e duração da doença",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Análise de indicadores",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 40
+      },
+      "changedFields": [
+        "content",
+        "task"
+      ],
+      "status": "ajustada",
+      "reason": "O comando cobra explicar aumento de prevalência com queda da letalidade, não selecionar uma resposta operacional de vigilância. C08/C07 mantêm a conexão com avaliação epidemiológica coletiva.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C07",
+          "article": 6,
+          "clause": "VII"
+        }
+      ]
+    },
+    {
+      "question": 35,
+      "pagePdf": 11,
+      "book2Question": 43,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Acolhimento e manejo inicial de sofrimento psíquico após desastre",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 41
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Acolhimento e manejo inicial de sofrimento psíquico após desastre",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C10",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 41
+      },
+      "changedFields": [
+        "theme",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O gabarito prioriza escuta ativa e seguimento; não há procedimento clínico/cirúrgico que sustente C06. Comunicação e cuidado longitudinal correspondem a C10/C04.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 36,
+      "pagePdf": 11,
+      "book2Question": 11,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Hematologia",
+        "content": "Crise vaso-oclusiva dolorosa em anemia falciforme",
+        "theme": "Hematologia",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 42
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Hematologia",
+        "content": "Crise vaso-oclusiva dolorosa em anemia falciforme",
+        "theme": "Hematologia",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 42
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "A escolha de analgesia imediata para crise dolorosa intensa em doença falciforme é terapêutica de urgência, C05/C04.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 37,
+      "pagePdf": 12,
+      "book2Question": 12,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Queimadura pediátrica: cálculo de superfície corporal queimada e reposição inicial",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 43
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Queimadura pediátrica: cálculo de superfície corporal queimada e reposição inicial",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 43
+      },
+      "changedFields": [
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando cobra volume e tempo de reposição volêmica em queimadura extensa: decisão terapêutica em urgência (C05/C04), e não execução técnica de um procedimento (C06). Diagrama conferido visualmente.",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 38,
+      "pagePdf": 13,
+      "book2Question": 13,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Trauma torácico penetrante com instabilidade hemodinâmica",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 44
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Hemotórax traumático por ferimento penetrante: indicação de drenagem torácica",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 44
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O quadro e o gabarito especificam hemotórax com drenagem, compatíveis com C05/C06.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        }
+      ]
+    },
+    {
+      "question": 39,
+      "pagePdf": 13,
+      "book2Question": 14,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Infecção por HIV identificada no pré-natal e início do cuidado em rede",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C09",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 45
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Resultado reagente para HIV no pré-natal: acolhimento, escuta ativa e comunicação com respeito ao sigilo",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Comunicação",
+        "complexity": "N3",
+        "primaryCompetency": "C10",
+        "secondaryCompetency": "C13",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 45
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando cita expressamente comunicação, ética e cuidado humanizado; o gabarito é acolher e esclarecer. Não se pede iniciar terapia ou definir referência, afastando C04/C09 como foco.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        },
+        {
+          "code": "C13",
+          "article": 6,
+          "clause": "XIII"
+        }
+      ]
+    },
+    {
+      "question": 40,
+      "pagePdf": 13,
+      "book2Question": 15,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Síncope/bradicardia com suspeita de síndrome coronariana em UBS sem ECG",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C03",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 46
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Síncope/bradicardia com suspeita de síndrome coronariana em UBS sem ECG",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 46
+      },
+      "changedFields": [
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A decisão pedida é suporte medicamentoso com AAS enquanto se aciona o SAMU. A ausência de ECG não transforma a tarefa em exame complementar (C03).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 41,
+      "pagePdf": 13,
+      "book2Question": 6,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Anafilaxia após picada de abelha",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 47
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Alergia e imunologia",
+        "content": "Anafilaxia refratária à adrenalina em usuário de betabloqueador: indicação de glucagon",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 47
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "O núcleo é anafilaxia em uso de betabloqueador, não doença cardiovascular crônica; a seleção de glucagon corresponde a C05/C04.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 42,
+      "pagePdf": 13,
+      "book2Question": 7,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Neonatologia",
+        "content": "Infecção respiratória em lactente prematuro com comorbidade pulmonar",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 48
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pneumologia pediátrica",
+        "content": "Bronquiolite com hipoxemia e dificuldade de alimentação em lactente de risco: suporte inicial",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C04",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 48
+      },
+      "changedFields": [
+        "subarea",
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O paciente tem cinco meses e o problema atual é respiratório agudo, não doença do período neonatal. O antecedente de prematuridade não determina a subárea principal.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 43,
+      "pagePdf": 13,
+      "book2Question": 8,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Síndrome da cauda equina e encaminhamento para emergência cirúrgica",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C09",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 49
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Ortopedia e neurocirurgia",
+        "content": "Síndrome da cauda equina e encaminhamento para emergência cirúrgica",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C09",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 49
+      },
+      "changedFields": [
+        "subarea",
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "Anestesia em sela e incontinência indicam avaliação urgente de cauda equina; é emergência neurocirúrgica e referência na rede (C05/C09), não perioperatório geral.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        }
+      ]
+    },
+    {
+      "question": 44,
+      "pagePdf": 14,
+      "book2Question": 9,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Interpretação de exames de rotina no pré-natal inicial",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Interpretação de exames",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 50
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Pré-natal: interpretação de IgG reagente e IgM não reagente para toxoplasmose",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Interpretação de exames",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 50
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede significado do exame sorológico, sem escolher tratamento; C03 basta e C04 não é demonstrada pela tarefa.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 45,
+      "pagePdf": 14,
+      "book2Question": 10,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Orientação sobre vacina tríplice viral e eventos adversos",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Prevenção",
+        "complexity": "N2",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 51
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Hesitação vacinal: acolhimento dos pais e esclarecimento sobre ausência de associação entre vacina e autismo",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Comunicação",
+        "complexity": "N2",
+        "primaryCompetency": "C10",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 51
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pergunta a abordagem com os pais e o gabarito pede acolher e informar; comunicação é principal, prevenção vacinal é secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        },
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        }
+      ]
+    },
+    {
+      "question": 46,
+      "pagePdf": 14,
+      "book2Question": 1,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Dor torácica aguda em pessoa com risco cardiovascular",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C05",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 52
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Dor torácica aguda em pessoa com risco cardiovascular",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C05",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 52
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "A conduta solicitada é ECG e marcadores de necrose na avaliação de dor torácica aguda; C03/C05 permanecem adequadas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 47,
+      "pagePdf": 14,
+      "book2Question": 2,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Restrição alimentar após engasgo e perda ponderal na infância",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C10",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 53
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria da infância e adolescência",
+        "content": "Transtorno alimentar restritivo evitativo após engasgo: diagnóstico diferencial",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 53
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "content",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "Causas orgânicas foram excluídas e o comando diferencia transtornos alimentares. O domínio central é saúde mental infantojuvenil, não apenas a faixa etária; não se pede comunicação (C10).",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 48,
+      "pagePdf": 14,
+      "book2Question": 3,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Atendimento pré-hospitalar ao trauma motociclístico",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 54
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Fratura exposta de clavícula no trauma: curativo e imobilização pré-hospitalar",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 54
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O comando exige cuidado pré-hospitalar de trauma e imobilização; C05/C06 estão sustentadas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        }
+      ]
+    },
+    {
+      "question": 49,
+      "pagePdf": 14,
+      "book2Question": 4,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Autonomia reprodutiva e requisitos para esterilização voluntária",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Ética/documentação",
+        "complexity": "N2",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 55
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Autonomia reprodutiva e requisitos para esterilização voluntária",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Ética/documentação",
+        "complexity": "N2",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 55
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando combina norma de planejamento familiar, autonomia e informação sobre alternativas; C13 principal e C10 secundária são pertinentes.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C13",
+          "article": 6,
+          "clause": "XIII"
+        },
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        }
+      ]
+    },
+    {
+      "question": 50,
+      "pagePdf": 15,
+      "book2Question": 5,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Rastreamento de câncer colorretal em pessoa com risco familiar",
+        "theme": "Atenção primária e medicina de família",
+        "task": "Prevenção",
+        "complexity": "N2",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C03",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 56
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Rastreamento de câncer colorretal em pessoa com risco familiar",
+        "theme": "Rastreamento e prevenção do câncer",
+        "task": "Prevenção",
+        "complexity": "N2",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C03",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 56
+      },
+      "changedFields": [
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "A pergunta é sobre início de colonoscopia por risco familiar; prevenção e escolha de exame sustentam C08/C03. O tema foi explicitado sem mudar a área MFC.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 51,
+      "pagePdf": 15,
+      "book2Question": 80,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Clínica médica geral",
+        "content": "Intoxicação exógena grave com rebaixamento de consciência",
+        "theme": "Clínica médica geral",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C02",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 57
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Toxicologia clínica",
+        "content": "Síndrome colinérgica: identificação de intoxicação por organofosforado",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C05",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 57
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O suporte já está descrito; a pergunta solicita identificar o agente tóxico. A tarefa é diagnóstica, no contexto de emergência.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 52,
+      "pagePdf": 15,
+      "book2Question": 81,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Impetigo na infância",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 58
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Dermatologia pediátrica",
+        "content": "Impetigo na infância",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 58
+      },
+      "changedFields": [
+        "subarea",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando solicita diagnóstico de impetigo a partir das lesões e da foto. Não cobra tratamento (C04). Imagem conferida visualmente.",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 53,
+      "pagePdf": 16,
+      "book2Question": 82,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Neonatologia",
+        "content": "Malformação esofágica neonatal sugerida por polidrâmnio",
+        "theme": "Neonatologia",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C05",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 59
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Neonatologia",
+        "content": "Atresia esofágica neonatal: diagnóstico clínico e radiográfico",
+        "theme": "Neonatologia",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 59
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A pergunta pede o tipo de atresia, apoiada em sinais clínicos e radiografia com contraste; C02/C03 são mais diretas que emergência terapêutica (C05).",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 54,
+      "pagePdf": 16,
+      "book2Question": 83,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Colo uterino curto em gestante com antecedente de prematuridade",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 60
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Colo uterino curto em gestante com antecedente de prematuridade",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 60
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O item pede manejo farmacológico preventivo diante de colo curto e antecedente de prematuridade; C04 é pertinente, sem necessidade de acrescentar competência secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 55,
+      "pagePdf": 16,
+      "book2Question": 84,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Neurologia",
+        "content": "Dor neuropática diabética",
+        "theme": "Neurologia",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 61
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Neurologia",
+        "content": "Dor neuropática diabética",
+        "theme": "Neurologia",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 61
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando cobra escolha de medicamento para neuropatia dolorosa diabética; C04 e a subárea de neurologia são compatíveis.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 56,
+      "pagePdf": 16,
+      "book2Question": 85,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Estudo epidemiológico de hipertensão na atenção primária",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Análise de evidências",
+        "complexity": "N3",
+        "primaryCompetency": "C14",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 62
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Delineamento caso-controle: identificação a partir da seleção de casos e controles",
+        "theme": "Epidemiologia e métodos de pesquisa",
+        "task": "Análise de evidências",
+        "complexity": "N3",
+        "primaryCompetency": "C14",
+        "secondaryCompetency": "",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 62
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O objeto avaliado é o delineamento do estudo, não o tratamento da hipertensão ou uma ação de vigilância. C14 é a associação analítica mais próxima para leitura de evidências; C08 não é diretamente cobrada.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C14",
+          "article": 6,
+          "clause": "XIV"
+        }
+      ]
+    },
+    {
+      "question": 57,
+      "pagePdf": 17,
+      "book2Question": 86,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Prevenção do suicídio em contexto indígena com respeito cultural",
+        "theme": "Saúde mental",
+        "task": "Comunicação",
+        "complexity": "N3",
+        "primaryCompetency": "C01",
+        "secondaryCompetency": "C10",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 63
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Prevenção do suicídio em contexto indígena com respeito cultural",
+        "theme": "Saúde mental",
+        "task": "Comunicação",
+        "complexity": "N3",
+        "primaryCompetency": "C01",
+        "secondaryCompetency": "C10",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 63
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando exige abordagem culturalmente respeitosa após suicídio em comunidade indígena: C01 é explícita e a comunicação acolhedora sustenta C10.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C01",
+          "article": 6,
+          "clause": "I"
+        },
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        }
+      ]
+    },
+    {
+      "question": 58,
+      "pagePdf": 17,
+      "book2Question": 73,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Clínica médica geral",
+        "content": "Ascite febril em pessoa com uso crônico de álcool",
+        "theme": "Clínica médica geral",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 64
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Gastroenterologia e hepatologia",
+        "content": "Ascite febril em provável cirrose: indicação de paracentese diagnóstica",
+        "theme": "Doenças hepáticas e suas complicações",
+        "task": "Procedimento",
+        "complexity": "N3",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 64
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O gabarito indica paracentese, procedimento diagnóstico; C06 principal e C03 secundária refletem a tarefa solicitada.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 59,
+      "pagePdf": 17,
+      "book2Question": 74,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Leucemia linfoblástica aguda com pancitopenia e blastos",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 65
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Hematologia pediátrica",
+        "content": "Leucemia linfoblástica aguda com pancitopenia e blastos",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 65
+      },
+      "changedFields": [
+        "subarea"
+      ],
+      "status": "ajustada",
+      "reason": "A hipótese diagnóstica depende de quadro clínico e hemograma com blastos; C02/C03 são compatíveis. A subárea é especificada para refletir o conteúdo.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 60,
+      "pagePdf": 17,
+      "book2Question": null,
+      "key": "6",
+      "officialStatus": "Anulada",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Trauma grave pediátrico com comprometimento de via aérea",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 66
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Anatomia da via aérea pediátrica aplicada à segurança da intubação",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Conhecimento anatômico aplicado",
+        "complexity": "N3",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C05",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 66
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede particularidade anatômica para um procedimento seguro, não uma medida de estabilização. Mantém-se a anulação, sem eleger alternativa correta.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        },
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        }
+      ]
+    },
+    {
+      "question": 61,
+      "pagePdf": 17,
+      "book2Question": 76,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Teste HPV oncogênico positivo e citologia reflexa",
+        "theme": "Obstetrícia e pré-natal",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 67
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Rastreamento do câncer do colo uterino: citologia reflexa após HPV oncogênico não 16/18",
+        "theme": "Rastreamento e prevenção do câncer",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 67
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "Mulher assintomática não gestante, em rastreamento cervical: não é obstetrícia. A resposta solicita exame reflexo (C03), em prevenção secundária (C08), não encaminhamento (C09).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        }
+      ]
+    },
+    {
+      "question": 62,
+      "pagePdf": 18,
+      "book2Question": 77,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Indicador de qualidade do pré-natal na atenção primária",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 68
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Indicador de qualidade do pré-natal na atenção primária",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 68
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando pede requisito de indicador de qualidade e financiamento da APS para pré-natal; C09/C08 são compatíveis com organização e prevenção.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        }
+      ]
+    },
+    {
+      "question": 63,
+      "pagePdf": 18,
+      "book2Question": 78,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Impacto de ponto de corte diagnóstico sobre classificação de hipertensão",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Análise de evidências",
+        "complexity": "N3",
+        "primaryCompetency": "C14",
+        "secondaryCompetency": "C08",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 69
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Impacto de ponto de corte diagnóstico sobre classificação de hipertensão",
+        "theme": "Epidemiologia e desempenho de testes diagnósticos",
+        "task": "Análise de evidências",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C14",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 69
+      },
+      "changedFields": [
+        "theme",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O objeto é o efeito de alterar limiar diagnóstico sobre detecção e falsos positivos; interpretação de desempenho diagnóstico (C03) é principal, com análise crítica (C14), sem plano de vigilância (C08).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C14",
+          "article": 6,
+          "clause": "XIV"
+        }
+      ]
+    },
+    {
+      "question": 64,
+      "pagePdf": 18,
+      "book2Question": 79,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Reorganização do cuidado em CAPS para esquizofrenia e uso de álcool",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C09",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 70
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Reorganização do cuidado em CAPS para esquizofrenia e uso de álcool",
+        "theme": "Saúde mental",
+        "task": "Organização do cuidado",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 70
+      },
+      "changedFields": [
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A pergunta solicita pontos da rede para articular o cuidado, não medicação. C09 é principal e C04 representa o plano terapêutico em rede.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 65,
+      "pagePdf": 18,
+      "book2Question": 66,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Clínica médica geral",
+        "content": "Lesão anular pruriginosa compatível com dermatofitose",
+        "theme": "Clínica médica geral",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 71
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Dermatologia",
+        "content": "Dermatofitose cutânea: escolha de antifúngico tópico",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 71
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede o medicamento a prescrever, não apenas o diagnóstico; C04 deve ser principal e C02 secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 66,
+      "pagePdf": 18,
+      "book2Question": 67,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Convulsão febril em criança pequena",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C02",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 72
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Neurologia pediátrica",
+        "content": "Crise febril simples resolvida: orientação familiar e acompanhamento ambulatorial",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C10",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 72
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "Após crise breve já encerrada e exame neurológico normal, a decisão é orientar e acompanhar; não se trata de controlar convulsão ativa. C04/C10 representam o plano e a orientação familiar.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        }
+      ]
+    },
+    {
+      "question": 67,
+      "pagePdf": 19,
+      "book2Question": 68,
+      "key": "C",
+      "officialStatus": "Desconsiderada pela TRI",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Trauma pélvico instável com choque hemorrágico persistente",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 73
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Trauma e urgência cirúrgica",
+        "content": "Trauma pélvico instável com choque hemorrágico persistente",
+        "theme": "Urgência, trauma e estabilização",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C06",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 73
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "Choque persistente após estabilização mecânica da pelve pede intervenção cirúrgica; C05/C06 permanecem adequadas. A desconsideração pela TRI é preservada e a radiografia foi conferida visualmente.",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C05",
+          "article": 6,
+          "clause": "V"
+        },
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        }
+      ]
+    },
+    {
+      "question": 68,
+      "pagePdf": 19,
+      "book2Question": 69,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Osteoporose em pessoa idosa com fratura por fragilidade",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 74
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Endocrinologia e metabolismo",
+        "content": "Osteoporose em pessoa idosa com fratura por fragilidade",
+        "theme": "Saúde óssea e prevenção de fraturas",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 74
+      },
+      "changedFields": [
+        "subarea",
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "A doença e o tratamento cobrados são osteoporose com fratura por fragilidade; hipertensão é antecedente e não determina cardiologia como subárea. C04/C03 permanecem pertinentes.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 69,
+      "pagePdf": 19,
+      "book2Question": 70,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Violência por parceiro íntimo e acolhimento na atenção primária",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Comunicação",
+        "complexity": "N3",
+        "primaryCompetency": "C01",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 75
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Violência por parceiro íntimo: plano terapêutico, avaliação de risco, rede de apoio e notificação",
+        "theme": "Violência e proteção à saúde",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C12",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 75
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede plano e intervenções; o gabarito combina cuidado multiprofissional e notificação. C04/C12 representam as ações diretamente exigidas. Respeito à singularidade é transversal, não razão para omitir a tarefa.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C12",
+          "article": 6,
+          "clause": "XII"
+        }
+      ]
+    },
+    {
+      "question": 70,
+      "pagePdf": 20,
+      "book2Question": 71,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Coordenação do cuidado para idosa com hipoglicemia e limitação funcional",
+        "theme": "Atenção primária e medicina de família",
+        "task": "Gestão",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C11",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 76
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Coordenação do cuidado para idosa com hipoglicemia e limitação funcional",
+        "theme": "Atenção primária e medicina de família",
+        "task": "Organização do cuidado",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C11",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 76
+      },
+      "changedFields": [
+        "task"
+      ],
+      "status": "ajustada",
+      "reason": "A resposta articula suporte comunitário e equipe na dificuldade de uso de insulina; C09/C11 são compatíveis com coordenação e trabalho em equipe.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C11",
+          "article": 6,
+          "clause": "XI"
+        }
+      ]
+    },
+    {
+      "question": 71,
+      "pagePdf": 20,
+      "book2Question": 72,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Redução de danos e intervenção breve para uso de crack",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 77
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Uso de crack: escolha da estratégia inicial de redução de danos",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C01",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 77
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede estratégia de cuidado orientada ao objetivo expresso pela pessoa, não descreve intervenção breve específica. C04 é principal, com respeito à singularidade (C01); não há tarefa comunicacional específica.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C01",
+          "article": 6,
+          "clause": "I"
+        }
+      ]
+    },
+    {
+      "question": 72,
+      "pagePdf": 20,
+      "book2Question": 94,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Síndrome febril com odinofagia na adolescência",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 78
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Mononucleose infecciosa: identificação clínica de infecção pelo vírus Epstein-Barr",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 78
+      },
+      "changedFields": [
+        "content",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "É reconhecimento clínico do agente etiológico; não se pede exame complementar que sustente C03.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 73,
+      "pagePdf": 20,
+      "book2Question": 95,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Neonatologia",
+        "content": "Atualização vacinal de lactente com síndrome renal",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Prevenção",
+        "complexity": "N2",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 79
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Imunizações pediátricas",
+        "content": "Vacinação de criança em corticoterapia imunossupressora: adiamento de vacina viva atenuada",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Prevenção",
+        "complexity": "N2",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 79
+      },
+      "changedFields": [
+        "subarea",
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "A criança tem um ano e quatro meses, fora do período neonatal. O foco é vacinação na imunossupressão, não neonatologia.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 74,
+      "pagePdf": 20,
+      "book2Question": 96,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Nefrologia e urologia clínica",
+        "content": "Sintomas do trato urinário inferior e avaliação prostática",
+        "theme": "Nefrologia e urologia clínica",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 80
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Nefrologia e urologia clínica",
+        "content": "Sintomas do trato urinário inferior e avaliação prostática",
+        "theme": "Nefrologia e urologia clínica",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 80
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando exige escolha de exame para complementar avaliação de sintomas prostáticos e PSA total elevado; C03/C02 são pertinentes.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 75,
+      "pagePdf": 21,
+      "book2Question": 97,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Cisto ovariano hemorrágico ao ultrassom",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 81
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Cisto do corpo lúteo: diagnóstico ultrassonográfico no contexto do ciclo menstrual",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 81
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O gabarito D corresponde a cisto lúteo; cisto hemorrágico é alternativa distratora C. C02/C03 permanecem adequadas. Imagem conferida visualmente.",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 76,
+      "pagePdf": 21,
+      "book2Question": 98,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "TDAH infantil com prejuízo funcional e necessidade de plano terapêutico",
+        "theme": "Pediatria clínica e desenvolvimento",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 82
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria da infância e adolescência",
+        "content": "TDAH infantil com prejuízo funcional e necessidade de plano terapêutico",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 82
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O núcleo é tratamento farmacológico do TDAH após falha das medidas isoladas, pertencente à saúde mental infantojuvenil; não há decisão de rede que sustente C09. C04 é diretamente cobrada.",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 77,
+      "pagePdf": 21,
+      "book2Question": 99,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Resposta de saúde coletiva a inundações e famílias desalojadas",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C07",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 83
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Desastres por inundação: vigilância epidemiológica e mapeamento para redução do risco",
+        "theme": "Saúde ambiental e prevenção de agravos",
+        "task": "Vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 83
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A pergunta exige a etapa e as ações de vigilância em desastres. C08 representa prevenção e vigilância como foco; C07 sustenta análise territorial.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C07",
+          "article": 6,
+          "clause": "VII"
+        }
+      ]
+    },
+    {
+      "question": 78,
+      "pagePdf": 21,
+      "book2Question": 100,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Efeitos adversos ou interação medicamentosa em idoso com depressão",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 84
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Distúrbios hidroeletrolíticos e segurança medicamentosa",
+        "content": "Suspeita de hiponatremia associada à paroxetina: escolha do exame confirmatório",
+        "theme": "Segurança medicamentosa",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 84
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede dosagem laboratorial e o gabarito é sódio. A alteração metabólica iatrogênica, não o tratamento da depressão ou a hipertensão prévia, define o objeto avaliado.",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 79,
+      "pagePdf": 21,
+      "book2Question": 87,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Pneumologia e infectologia respiratória",
+        "content": "Perda ponderal e tosse crônica: investigação e fluxo para tuberculose",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 85
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Pneumologia e infectologia respiratória",
+        "content": "Tuberculose pulmonar em tratamento: periodicidade de acompanhamento na atenção primária",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Acompanhamento",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 85
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O diagnóstico e a prescrição já estão estabelecidos; a pergunta é a frequência de monitoramento, não investigação ou fluxo de referência. C04 inclui acompanhar plano terapêutico.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 80,
+      "pagePdf": 22,
+      "book2Question": 88,
+      "key": "C",
+      "officialStatus": "Desconsiderada pela TRI",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Surto de hepatite A, saneamento e ação intersetorial",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C07",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 86
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Surto de hepatite A, saneamento e ação intersetorial",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C07",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 86
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "A decisão pede articulação intersetorial para controle do risco hídrico em surto; C07/C08 são adequadas. Mantém-se a desconsideração pela TRI.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C07",
+          "article": 6,
+          "clause": "VII"
+        },
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        }
+      ]
+    },
+    {
+      "question": 81,
+      "pagePdf": 22,
+      "book2Question": 89,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Abscesso hepático pós-procedimento e drenagem guiada por imagem",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 87
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Abscesso hepático pós-procedimento e drenagem guiada por imagem",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Procedimento",
+        "complexity": "N3",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C04",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 87
+      },
+      "changedFields": [
+        "task"
+      ],
+      "status": "ajustada",
+      "reason": "O manejo solicitado é drenagem percutânea guiada por imagem, justificando C06 principal; C04 permanece pelo plano terapêutico combinado.",
+      "visualChecked": true,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    },
+    {
+      "question": 82,
+      "pagePdf": 23,
+      "book2Question": 90,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Anemia na gestação após cirurgia bariátrica",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 88
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Anemia ferropriva na gestação após bypass gástrico: reposição parenteral de ferro",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 88
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede conduta terapêutica segundo exames e contexto de má absorção; C04/C03 estão adequadas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 83,
+      "pagePdf": 23,
+      "book2Question": 91,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Clínica médica geral",
+        "content": "Manejo longitudinal da fibromialgia na atenção primária",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 89
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Reumatologia e medicina baseada em evidências",
+        "content": "Fibromialgia e solicitação de Cannabis medicinal: comunicação sobre insuficiência de evidências no SUS",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Análise de evidências",
+        "complexity": "N2",
+        "primaryCompetency": "C14",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 89
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "task",
+        "primaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O gabarito exige informar a insuficiência de evidências; não se escolhe um esquema terapêutico para fibromialgia. C14 representa análise de evidências, com comunicação clínica C10.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C14",
+          "article": 6,
+          "clause": "XIV"
+        },
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        }
+      ]
+    },
+    {
+      "question": 84,
+      "pagePdf": 23,
+      "book2Question": 92,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Autonomia e confidencialidade no cuidado sexual da adolescente",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Ética/documentação",
+        "complexity": "N3",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 90
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Autonomia e confidencialidade no cuidado sexual da adolescente",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Ética/documentação",
+        "complexity": "N3",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "C10",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 90
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O comando centra autonomia e confidencialidade da adolescente; C13 principal e C10 secundária são pertinentes ao consentimento e cuidado sexual.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C13",
+          "article": 6,
+          "clause": "XIII"
+        },
+        {
+          "code": "C10",
+          "article": 6,
+          "clause": "X"
+        }
+      ]
+    },
+    {
+      "question": 85,
+      "pagePdf": 23,
+      "book2Question": 93,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Cuidado em rede para pessoa em situação de rua com esquizofrenia",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C01",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 91
+      },
+      "reviewed": {
+        "area": "Medicina da Família e Comunidade",
+        "subarea": "Atenção primária e medicina de família",
+        "content": "Cuidado em rede para pessoa em situação de rua com esquizofrenia",
+        "theme": "Saúde mental",
+        "task": "Organização do cuidado",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C01",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 91
+      },
+      "changedFields": [
+        "task"
+      ],
+      "status": "ajustada",
+      "reason": "A resposta exige acionar rede psicossocial e cuidado intersetorial a partir da APS, não escolher medicamento; C09/C01 estão adequadas à coordenação com respeito à vulnerabilidade.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C01",
+          "article": 6,
+          "clause": "I"
+        }
+      ]
+    },
+    {
+      "question": 86,
+      "pagePdf": 23,
+      "book2Question": 61,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Cardiologia e vascular",
+        "content": "Esquistossomose hepatoesplênica com hipertensão portal",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 92
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Infectologia e hepatologia",
+        "content": "Esquistossomose hepatoesplênica: confirmação parasitológica em hipertensão portal",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 92
+      },
+      "changedFields": [
+        "subarea",
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "Hipertensão portal não é hipertensão cardiovascular. O comando pede confirmação de parasitose hepatoesplênica, compatível com C03/C02.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 87,
+      "pagePdf": 24,
+      "book2Question": 62,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Sofrimento psíquico e possível transtorno depressivo na adolescência",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C10",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 93
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Sigilo na adolescência: orientação sexual e comunicação de comportamentos autolesivos",
+        "theme": "Ética, sigilo e direitos do paciente",
+        "task": "Ética/documentação",
+        "complexity": "N3",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "C01",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 93
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pergunta que informações preservar ou compartilhar com os pais; não pede diagnóstico de depressão. C13 trata de sigilo e segurança; C01 respeita orientação sexual e singularidade.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C13",
+          "article": 6,
+          "clause": "XIII"
+        },
+        {
+          "code": "C01",
+          "article": 6,
+          "clause": "I"
+        }
+      ]
+    },
+    {
+      "question": 88,
+      "pagePdf": 24,
+      "book2Question": 63,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Pneumologia e infectologia respiratória",
+        "content": "Sigilo e autonomia no cuidado de pessoa com HIV, tuberculose e criptococose",
+        "theme": "Saúde sexual e reprodutiva",
+        "task": "Ética/documentação",
+        "complexity": "N3",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "C09",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 94
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Documentação médica e informações em saúde",
+        "content": "Declaração de óbito: sequência causal em paciente com HIV, tuberculose e hemorragia torácica",
+        "theme": "Documentação médica e mortalidade",
+        "task": "Documentação médica",
+        "complexity": "N3",
+        "primaryCompetency": "C12",
+        "secondaryCompetency": "C13",
+        "aps": "nao_evidenciado",
+        "sus": "contextual",
+        "sourceRow": 94
+      },
+      "changedFields": [
+        "area",
+        "subarea",
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede preencher a declaração de óbito da causa terminal à básica; C12 a menciona expressamente. O pedido prévio de sigilo compõe o contexto ético (C13), mas não torna o foco uma decisão de rede (C09) ou pneumologia.",
+      "visualChecked": false,
+      "confidence": "moderada",
+      "normativeReference": [
+        {
+          "code": "C12",
+          "article": 6,
+          "clause": "XII"
+        },
+        {
+          "code": "C13",
+          "article": 6,
+          "clause": "XIII"
+        }
+      ]
+    },
+    {
+      "question": 89,
+      "pagePdf": 24,
+      "book2Question": 64,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Lesão vulvar crônica em idosa e investigação diagnóstica",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 95
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Lesão vulvar crônica suspeita de neoplasia: confirmação histológica por biópsia",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Investigação",
+        "complexity": "N3",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 95
+      },
+      "changedFields": [
+        "content"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede exame confirmatório para lesão persistente e ulcerada; C03/C02 estão adequadas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 90,
+      "pagePdf": 25,
+      "book2Question": 65,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Pneumologia e infectologia respiratória",
+        "content": "Pneumonia adquirida na comunidade sem critérios de gravidade",
+        "theme": "Pneumologia e infectologia respiratória",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 96
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Pneumologia e infectologia respiratória",
+        "content": "Pneumonia adquirida na comunidade sem critérios de gravidade",
+        "theme": "Pneumologia e infectologia respiratória",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C09",
+        "aps": "exigido",
+        "sus": "contextual",
+        "sourceRow": 96
+      },
+      "changedFields": [],
+      "status": "mantida",
+      "reason": "O manejo é antibiótico oral com reavaliação, sustentando C04. A decisão entre manter cuidado na UBS ou encaminhar sustenta C09 como secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        }
+      ]
+    },
+    {
+      "question": 91,
+      "pagePdf": 25,
+      "book2Question": 56,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Agitação aguda em adolescente com transtorno do espectro autista",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C05",
+        "secondaryCompetency": "C10",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 97
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "TEA na adolescência: diagnóstico diferencial da crise de desregulação comportamental",
+        "theme": "Saúde mental",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "nao_evidenciado",
+        "sus": "nao_evidenciado",
+        "sourceRow": 97
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pergunta qual diagnóstico explica o episódio; não pede tratar a agitação nem realizar comunicação. C02 é a competência diretamente solicitada.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 92,
+      "pagePdf": 25,
+      "book2Question": 57,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Neonatologia",
+        "content": "Coqueluche em lactente com tosse paroxística e cianose",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 98
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Infectologia pediátrica",
+        "content": "Coqueluche em lactente: confirmação por PCR em amostra de nasofaringe",
+        "theme": "Doenças infecciosas, prevenção e vigilância",
+        "task": "Investigação",
+        "complexity": "N2",
+        "primaryCompetency": "C03",
+        "secondaryCompetency": "C02",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 98
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "task",
+        "primaryCompetency",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O paciente tem três meses, fora do período neonatal. Pergunta-se o exame confirmatório, tornando C03 principal e C02 secundária.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        },
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 93,
+      "pagePdf": 25,
+      "book2Question": 58,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Negligência médica no reconhecimento de complicação pós-operatória",
+        "theme": "Cirurgia geral e perioperatório",
+        "task": "Ética/documentação",
+        "complexity": "N3",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 99
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Complicações cirúrgicas e responsabilidade profissional",
+        "content": "Negligência médica no reconhecimento de complicação pós-operatória",
+        "theme": "Ética e responsabilidade profissional",
+        "task": "Ética/documentação",
+        "complexity": "N3",
+        "primaryCompetency": "C13",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "nao_evidenciado",
+        "sourceRow": 99
+      },
+      "changedFields": [
+        "subarea",
+        "theme"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede reconhecer negligência na conduta profissional, não definir tratamento da fístula; C13 é adequada.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C13",
+          "article": 6,
+          "clause": "XIII"
+        }
+      ]
+    },
+    {
+      "question": 94,
+      "pagePdf": 25,
+      "book2Question": 59,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Amenorreia primária com desenvolvimento puberal presente",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 100
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Ginecologia e saúde reprodutiva",
+        "content": "Amenorreia primária com caracteres sexuais secundários: hipótese de anomalia Mülleriana",
+        "theme": "Ginecologia e saúde reprodutiva",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 100
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando pede a hipótese diagnóstica com base na história e no exame físico, não selecionar ou interpretar um exame complementar; C02 basta.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 95,
+      "pagePdf": 26,
+      "book2Question": 60,
+      "key": "C",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Uso problemático de álcool e intervenção breve na UBS",
+        "theme": "APS, SUS e organização do cuidado",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C08",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 101
+      },
+      "reviewed": {
+        "area": "Saúde Mental",
+        "subarea": "Psiquiatria e saúde mental",
+        "content": "Uso problemático de álcool e intervenção breve na UBS",
+        "theme": "Saúde mental",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C11",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 101
+      },
+      "changedFields": [
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A alternativa correta propõe intervenção breve e terapia multiprofissional para uso de álcool: C04 principal com trabalho em equipe (C11), em vez de vigilância/prevenção coletiva (C08).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C11",
+          "article": 6,
+          "clause": "XI"
+        }
+      ]
+    },
+    {
+      "question": 96,
+      "pagePdf": 26,
+      "book2Question": 51,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Clínica Médica",
+        "subarea": "Endocrinologia e metabolismo",
+        "content": "Emagrecimento e palpitações com suspeita de hipertireoidismo",
+        "theme": "Endocrinologia e metabolismo",
+        "task": "Diagnóstico",
+        "complexity": "N2",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 102
+      },
+      "reviewed": {
+        "area": "Clínica Médica",
+        "subarea": "Endocrinologia e metabolismo",
+        "content": "Hipertireoidismo: escolha de antitireoidiano e controle dos sintomas adrenérgicos",
+        "theme": "Endocrinologia e metabolismo",
+        "task": "Tratamento/conduta",
+        "complexity": "N2",
+        "primaryCompetency": "C04",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 102
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "primaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando é explícito sobre o esquema terapêutico a instituir; TSH e T4 já foram fornecidos. C04 deve ser principal, com C03 secundária pelo suporte laboratorial.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 97,
+      "pagePdf": 26,
+      "book2Question": 52,
+      "key": "B",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Pediatria",
+        "subarea": "Pediatria clínica e desenvolvimento",
+        "content": "Febre, perda ponderal e hipertensão em criança: investigação de causa secundária",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "C03",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 103
+      },
+      "reviewed": {
+        "area": "Pediatria",
+        "subarea": "Oncologia pediátrica",
+        "content": "Neuroblastoma: massa abdominal que cruza a linha média e equimoses periorbitárias",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Diagnóstico",
+        "complexity": "N3",
+        "primaryCompetency": "C02",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "contextual",
+        "sourceRow": 103
+      },
+      "changedFields": [
+        "subarea",
+        "content",
+        "theme",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando exige hipótese clínica de neuroblastoma; hipertensão é um achado, não o conteúdo principal. Não são apresentados exames complementares para justificar C03.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C02",
+          "article": 6,
+          "clause": "II"
+        }
+      ]
+    },
+    {
+      "question": 98,
+      "pagePdf": 26,
+      "book2Question": 53,
+      "key": "A",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia geral e perioperatório",
+        "content": "Hérnia inguinal redutível em lactente e cirurgia eletiva",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Procedimento",
+        "complexity": "N2",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "C09",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 104
+      },
+      "reviewed": {
+        "area": "Cirurgia Geral",
+        "subarea": "Cirurgia pediátrica",
+        "content": "Hérnia inguinal redutível em lactente e cirurgia eletiva",
+        "theme": "Saúde da criança e do adolescente",
+        "task": "Procedimento",
+        "complexity": "N2",
+        "primaryCompetency": "C06",
+        "secondaryCompetency": "",
+        "aps": "contextual",
+        "sus": "exigido",
+        "sourceRow": 104
+      },
+      "changedFields": [
+        "subarea",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A pergunta pede indicação de cirurgia eletiva para hérnia redutível; C06 é direta. Não se solicita organização de referência na rede que exija C09.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C06",
+          "article": 6,
+          "clause": "VI"
+        }
+      ]
+    },
+    {
+      "question": 99,
+      "pagePdf": 26,
+      "book2Question": 54,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Gestante Rh negativa com Coombs indireto positivo",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 105
+      },
+      "reviewed": {
+        "area": "Ginecologia e Obstetrícia",
+        "subarea": "Obstetrícia e pré-natal",
+        "content": "Aloimunização Rh na gestação: encaminhamento ao pré-natal de alto risco",
+        "theme": "Gestação, parto e pré-natal",
+        "task": "Organização do cuidado",
+        "complexity": "N3",
+        "primaryCompetency": "C09",
+        "secondaryCompetency": "C03",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 105
+      },
+      "changedFields": [
+        "content",
+        "task",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "A decisão é encaminhar após Coombs indireto positivo; C09 é principal. O teste interpretado sustenta C03, e não uma prescrição terapêutica ainda não pedida (C04).",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C09",
+          "article": 6,
+          "clause": "IX"
+        },
+        {
+          "code": "C03",
+          "article": 6,
+          "clause": "III"
+        }
+      ]
+    },
+    {
+      "question": 100,
+      "pagePdf": 26,
+      "book2Question": 55,
+      "key": "D",
+      "officialStatus": "Mantida",
+      "original": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Resposta individual e coletiva a onda de calor",
+        "theme": "Doenças crônicas cardiometabólicas",
+        "task": "Tratamento/conduta",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C07",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 106
+      },
+      "reviewed": {
+        "area": "Saúde Coletiva",
+        "subarea": "Saúde coletiva, vigilância e SUS",
+        "content": "Agravo pelo calor em idosa: reposição hídrica, resfriamento e vigilância de vulneráveis no território",
+        "theme": "Saúde ambiental e prevenção de agravos",
+        "task": "Tratamento e vigilância",
+        "complexity": "N3",
+        "primaryCompetency": "C08",
+        "secondaryCompetency": "C04",
+        "aps": "exigido",
+        "sus": "exigido",
+        "sourceRow": 106
+      },
+      "changedFields": [
+        "content",
+        "theme",
+        "task",
+        "secondaryCompetency"
+      ],
+      "status": "ajustada",
+      "reason": "O comando exige duas abordagens: cuidado clínico individual e vigilância coletiva. C08/C04 cobrem ambas, em lugar de destacar apenas competências coletivas.",
+      "visualChecked": false,
+      "confidence": "alta",
+      "normativeReference": [
+        {
+          "code": "C08",
+          "article": 6,
+          "clause": "VIII"
+        },
+        {
+          "code": "C04",
+          "article": 6,
+          "clause": "IV"
+        }
+      ]
+    }
+  ],
+  "workbookUpdate": {
+    "updated": true,
+    "date": "2026-12-18",
+    "file": "analise_comparativa_enamed_2025_2026 (1).xlsx",
+    "sha256": "5bc9a48eef344a1817974642589d3a0f0c47d45e5405ef7afcbe2b0fc06d4a74",
+    "backup": "backups/analise_comparativa_enamed_2025_2026-antes-revisao-pedagogica.xlsx",
+    "backupSha256": "a9628041e3fecd51ae336bbfbfc822b285bfb17a7a32c5f56d2a4edac95f1e59",
+    "dependencies": [
+      "Resumo",
+      "Comparação"
+    ],
+    "unchangedSheet": "Prova 2025"
+  }
+}

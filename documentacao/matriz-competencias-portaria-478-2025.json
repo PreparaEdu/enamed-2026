@@ -1,0 +1,23 @@
+{
+  "source": "Portaria Inep nº 478, de 18 de julho de 2025, artigo 6º",
+  "url": "https://www.in.gov.br/en/web/dou/-/portaria-n-478-de-18-de-julho-de-2025-643085112",
+  "consultedCopy": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2025/07/PORTARIA-No-478-DE-18-DE-JULHO-DE-2025-PORTARIA-No-478-DE-18-DE-JULHO-DE-2025-DOU-Imprensa-Nacional.pdf",
+  "codeConvention": "C01 a C15 são identificadores analíticos locais para os incisos I a XV do artigo 6º; não são códigos de classificação oficial por item publicados pelo Inep.",
+  "competencies": {
+    "C01": {"clause":"I","label":"Singularidade, diversidade, equidade e direitos humanos"},
+    "C02": {"clause":"II","label":"Hipóteses diagnósticas e plano propedêutico a partir dos dados clínicos"},
+    "C03": {"clause":"III","label":"Solicitação e interpretação de exames complementares"},
+    "C04": {"clause":"IV","label":"Elaboração, pactuação e acompanhamento do plano terapêutico"},
+    "C05": {"clause":"V","label":"Reconhecimento, diagnóstico e tratamento de urgências e emergências"},
+    "C06": {"clause":"VI","label":"Indicação e realização segura de procedimentos clínicos ou cirúrgicos"},
+    "C07": {"clause":"VII","label":"Necessidades coletivas e proposição de intervenções com participação comunitária"},
+    "C08": {"clause":"VIII","label":"Intervenções coletivas, educação, promoção, prevenção e vigilância em saúde"},
+    "C09": {"clause":"IX","label":"Políticas e redes do SUS, referência e contrarreferência"},
+    "C10": {"clause":"X","label":"Comunicação clara, acessível, empática e segura"},
+    "C11": {"clause":"XI","label":"Trabalho em equipe com ética e respeito interprofissional"},
+    "C12": {"clause":"XII","label":"Prontuário, documentos médicos, declaração de óbito e notificações"},
+    "C13": {"clause":"XIII","label":"Ética profissional, sigilo, autonomia e direitos do paciente"},
+    "C14": {"clause":"XIV","label":"Educação permanente, análise crítica da literatura e prática baseada em evidências"},
+    "C15": {"clause":"XV","label":"Uso crítico e responsável das tecnologias da informação e comunicação"}
+  }
+}
